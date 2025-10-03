@@ -1,0 +1,203 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  color: #fff;
+  background-color: rgb(27, 26, 26);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container-card {
+  max-width: 1280px;
+  margin: 5px auto;
+}
+
+.container {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  margin-left: 80px;
+}
+
+.card {
+  border: 1px solid black;
+  border-radius: 7px;
+  padding: 20px 50px;
+  margin: 20px;
+  width: 350px;
+  background-color: rgb(50, 50, 50);
+  color: #fff;
+  height: auto;
+  text-align: center;
+  transition: all ease-in-out 0.3s;
+}
+
+.card:hover {
+  background-color: rgb(168, 167, 167);
+  color: rgb(74, 56, 138);
+}
+
+/* Card image */
+.card-img {
+  width: 120px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+/* Card texts */
+.name {
+  font-weight: bolder;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.email,
+.company {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+/* Button inside card */
+.button-details {
+  padding: 10px 23px;
+  border-radius: 7px;
+  color: #fff;
+  background-color: rgb(103, 144, 197);
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.button-details:hover {
+  cursor: pointer;
+  background-color: rgb(74, 56, 138);
+}
+
+/* UserDetails page */
+.container-user-details {
+  display: flex;
+  justify-content: center;
+}
+
+.content-user-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.content-user-details h2 {
+  text-align: center;
+  color: #fff;
+  font-size: 30px;
+  letter-spacing: 1px;
+}
+
+.card-user-details {
+  width: 550px;
+  height: auto;
+  background-color: rgb(62, 62, 62);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  justify-content: center;
+  gap: 50px;
+  padding: 20px;
+}
+
+.card-userDetails button{
+  padding: 10px 50px;
+  border-radius: 7px;
+  color: #fff;
+  background-color: rgb(103, 144, 197);
+  font-size: 14px;
+  letter-spacing: 0.4px;
+  text-align: center;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: all ease-in-out .3s;
+}
+
+.card-userDetails button:hover{
+  cursor: pointer;
+  background-color: rgb(236, 79, 79);
+}
+
+/* SearchBox */
+.container-header .content-header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.searchBox input{
+  padding: 10px;
+  border-radius: 7px;
+}
+
+.searchBox button {
+  padding: 10px 20px;
+  border-radius: 10px;
+  font-size: 13px;
+  background-color: rgb(72, 72, 72);
+  color: #fff;
+  cursor: pointer;
+  margin-left: 8px;
+}
+
+.searchBox button:hover {
+  background-color: rgb(74, 56, 138);
+}
+
+.search-form{
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.search-form a{
+  text-decoration: none;
+  font-size: 16px;
+  color: #fff;
+  font-weight: 600;
+  transition: all ease-in-out .3s;
+}
+
+.search-form a:hover {
+  color: rgb(121, 96, 212);
+  font-size: 17px;
+}
+
+.content-header-logo .logo {
+  width: 80px;
+  height: auto;
+}
+
+/* AddUserForm */
+.addUserForm h3 {
+  color: #fff;
+  font-size: 25px;
+}
+
+.addUserForm input,
+.addUserForm button {
+  margin: 20px 20px 0 0;
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 15px;
+}
+
+.addUserForm button {
+  padding: 10px 30px;
+  cursor: pointer;
+  transition: all ease-in-out .2s;
+}
+
+.addUserForm button:hover {
+  background-color: rgb(74, 56, 138);
+  color: #fff;
+}
